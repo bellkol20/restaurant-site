@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sunset Bistro | Home</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">SB</span>
+        <span class="logo-text">Sunset Bistro</span>
+      </a>
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content container">
+        <h1>Sunset Bistro</h1>
+        <p>Fresh flavors, warm evenings, and unforgettable memories.</p>
+        <a href="menu.html" class="btn primary-btn">View Our Menu</a>
+      </div>
+    </section>
+
+    <section class="section container intro">
+      <div class="intro-text">
+        <h2>Welcome to Sunset Bistro</h2>
+        <p>
+          Nestled in the heart of the city, Sunset Bistro brings together seasonal ingredients, handcrafted cocktails,
+          and cozy ambiance. Whether it’s a casual dinner or a special celebration, we’re here to make every moment
+          feel unforgettable.
+        </p>
+        <a href="about.html" class="btn ghost-btn">Learn Our Story</a>
+      </div>
+      <div class="intro-highlights">
+        <div class="highlight-card">
+          <h3>Farm-to-Table</h3>
+          <p>Locally sourced ingredients prepared fresh every day.</p>
+        </div>
+        <div class="highlight-card">
+          <h3>Chef’s Specials</h3>
+          <p>Rotating seasonal dishes inspired by global flavors.</p>
+        </div>
+        <div class="highlight-card">
+          <h3>Cozy Atmosphere</h3>
+          <p>Warm lighting, soft music, and friendly faces.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <h2 class="section-title center">Gallery</h2>
+        <p class="section-subtitle center">A glimpse of our dishes and space.</p>
+
+        <div class="slider" id="gallerySlider">
+          <div class="slider-track">
+            <div class="slide active">
+              <img src="https://images.pexels.com/photos/262978/pexels-photo-262978.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Elegant plated dish" />
+            </div>
+            <div class="slide">
+              <img src="https://images.pexels.com/photos/958545/pexels-photo-958545.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Pasta dish" />
+            </div>
+            <div class="slide">
+              <img src="https://images.pexels.com/photos/958545/pexels-photo-958545.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Seafood platter" />
+            </div>
+            <div class="slide">
+              <img src="https://images.pexels.com/photos/1860208/pexels-photo-1860208.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Restaurant interior" />
+            </div>
+            <div class="slide">
+              <img src="https://images.pexels.com/photos/6049699/pexels-photo-6049699.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Desserts on table" />
+            </div>
+            <div class="slide">
+              <img src="https://images.pexels.com/photos/958546/pexels-photo-958546.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Chef preparing food" />
+            </div>
+          </div>
+          <button class="slider-btn prev" aria-label="Previous slide">&#10094;</button>
+          <button class="slider-btn next" aria-label="Next slide">&#10095;</button>
+          <div class="slider-dots"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container callout">
+      <div class="callout-inner">
+        <h2>Book Your Table Tonight</h2>
+        <p>Walk-ins are welcome, but reservations are recommended on weekends.</p>
+        <a href="contact.html" class="btn primary-btn">Reserve Now</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-column">
+        <h3>Sunset Bistro</h3>
+        <p>123 Coastal Avenue<br />Your City, ST 00000</p>
+      </div>
+      <div class="footer-column">
+        <h3>Hours</h3>
+        <p>
+          Mon–Thu: 11:00am – 9:00pm<br />
+          Fri–Sat: 11:00am – 11:00pm<br />
+          Sun: 10:00am – 8:00pm (Brunch)
+        </p>
+      </div>
+      <div class="footer-column">
+        <h3>Connect</h3>
+        <ul class="social-links">
+          <li><a href="#" aria-label="Facebook">Facebook</a></li>
+          <li><a href="#" aria-label="Instagram">Instagram</a></li>
+          <li><a href="#" aria-label="Twitter">Twitter</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span id="year"></span> Sunset Bistro. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
