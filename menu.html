@@ -22,6 +22,7 @@
           <li><a href="menu.html" class="active">Menu</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="contact.html">Contact</a></li>
+          <li><a href="#shopping-cart" class="cart-nav-link">Cart (<span id="cartCount">0</span>)</a></li>
         </ul>
       </nav>
       <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
@@ -49,6 +50,7 @@
             <span class="price">$9</span>
           </div>
           <p>Grilled sourdough topped with marinated tomatoes, basil, and balsamic glaze.</p>
+          <button class="btn ghost-btn add-to-cart-btn" data-name="Roasted Tomato Bruschetta" data-price="9">Add to Cart</button>
         </article>
         <article class="menu-card">
           <div class="menu-card-header">
@@ -56,6 +58,7 @@
             <span class="price">$12</span>
           </div>
           <p>Lightly fried calamari served with lemon aioli and marinara.</p>
+          <button class="btn ghost-btn add-to-cart-btn" data-name="Crispy Calamari" data-price="12">Add to Cart</button>
         </article>
         <article class="menu-card">
           <div class="menu-card-header">
@@ -63,6 +66,7 @@
             <span class="price">$8</span>
           </div>
           <p>Ask your server about today’s chef-inspired creation.</p>
+          <button class="btn ghost-btn add-to-cart-btn" data-name="Seasonal Soup" data-price="8">Add to Cart</button>
         </article>
       </div>
     </section>
@@ -76,6 +80,7 @@
             <span class="price">$22</span>
           </div>
           <p>Pan-seared salmon with lemon herb butter, roasted potatoes, and asparagus.</p>
+          <button class="btn ghost-btn add-to-cart-btn" data-name="Seared Salmon" data-price="22">Add to Cart</button>
         </article>
         <article class="menu-card">
           <div class="menu-card-header">
@@ -83,6 +88,7 @@
             <span class="price">$18</span>
           </div>
           <p>Fettuccine with seasonal vegetables, parmesan cream sauce, and fresh herbs.</p>
+          <button class="btn ghost-btn add-to-cart-btn" data-name="Sunset Pasta" data-price="18">Add to Cart</button>
         </article>
         <article class="menu-card">
           <div class="menu-card-header">
@@ -90,6 +96,7 @@
             <span class="price">$20</span>
           </div>
           <p>Free-range chicken with garlic mashed potatoes and grilled broccolini.</p>
+          <button class="btn ghost-btn add-to-cart-btn" data-name="Herb-Roasted Chicken" data-price="20">Add to Cart</button>
         </article>
       </div>
     </section>
@@ -103,6 +110,7 @@
             <span class="price">$9</span>
           </div>
           <p>Vanilla bean custard with a caramelized sugar crust.</p>
+          <button class="btn ghost-btn add-to-cart-btn" data-name="Classic Crème Brûlée" data-price="9">Add to Cart</button>
         </article>
         <article class="menu-card">
           <div class="menu-card-header">
@@ -110,6 +118,7 @@
             <span class="price">$10</span>
           </div>
           <p>Warm chocolate cake with a molten center and vanilla ice cream.</p>
+          <button class="btn ghost-btn add-to-cart-btn" data-name="Chocolate Lava Cake" data-price="10">Add to Cart</button>
         </article>
         <article class="menu-card">
           <div class="menu-card-header">
@@ -117,7 +126,20 @@
             <span class="price">$8</span>
           </div>
           <p>Rotating flavors made with fresh fruit.</p>
+          <button class="btn ghost-btn add-to-cart-btn" data-name="Seasonal Sorbet Trio" data-price="8">Add to Cart</button>
         </article>
+      </div>
+    </section>
+
+    <section class="section container cart-section" id="shopping-cart">
+      <h2 class="section-title">Shopping Cart</h2>
+      <div class="cart-card">
+        <p class="cart-empty-message" id="cartEmptyMessage">Your cart is empty. Add items from the menu above.</p>
+        <ul class="cart-items" id="cartItems" aria-live="polite"></ul>
+        <div class="cart-footer">
+          <p class="cart-total">Total: <span id="cartTotal">$0.00</span></p>
+          <button class="btn primary-btn clear-cart-btn" id="clearCartBtn" type="button">Clear Cart</button>
+        </div>
       </div>
     </section>
   </main>
